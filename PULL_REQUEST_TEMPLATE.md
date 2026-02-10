@@ -1,6 +1,6 @@
 <!-- Reemplaza XXXX con el link correspondiente -->
 
-## Ticket: [Link de Jira](https://digiventures.atlassian.net/browse/OB-XXXX)
+## Ticket: [Link de Jira](https://digiventures.atlassian.net/browse/XXX-XXXX)
 
 <!-- Proporciona una descripción clara y concisa de los cambios introducidos en este PR.
      Inclui el contexto necesario para que los reviewers entiendan el problema y la solución. -->
