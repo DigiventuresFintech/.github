@@ -1,3 +1,12 @@
+<!-- Si tenes dudas sobre como armar un PR o Commits, acá podes revisar los guidelines 
+
+https://github.com/DigiventuresFintech/engineering-guidelines
+
+-->
+
+
+
+
 <!-- Reemplaza XXXX con el link correspondiente -->
 
 ## Ticket: [Link de Jira](https://digiventures.atlassian.net/browse/XXX-XXXX)
